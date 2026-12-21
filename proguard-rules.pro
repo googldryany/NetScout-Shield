@@ -1,0 +1,6 @@
+-keep class com.v2ray.ang.service.TProxyService { *; }
+-keep class libv2ray.** { *; }
+-keep class go.** { *; }
+-keep class com.scout.v2ray.model.** { *; }
+-dontwarn okio.**
+-dontwarn org.conscrypt.**
